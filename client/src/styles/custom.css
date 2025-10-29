@@ -1,18 +1,17 @@
-/* Space theme background */
+/* AstroDEX Space Theme */
 body {
   background: linear-gradient(135deg, 
-    #0f0f1a 0%,
-    #1a1b4b 20%,
-    #24163c 40%,
-    #1c1245 60%,
-    #150b2e 80%,
-    #0a0718 100%
-  );
+    #0a0118 0%,
+    #1c1245 25%,
+    #24163c 50%,
+    #1a1b4b 75%,
+    #0f0f1a 100%
+  ) fixed;
   min-height: 100vh;
   color-scheme: dark;
 }
 
-/* Starry background effect */
+/* Animated stars background */
 body::before {
   content: '';
   position: fixed;
@@ -21,25 +20,27 @@ body::before {
   width: 100%;
   height: 100%;
   background-image: 
-    radial-gradient(1px 1px at 20% 30%, white 1px, transparent 0),
-    radial-gradient(1px 1px at 40% 70%, white 1px, transparent 0),
-    radial-gradient(1px 1px at 60% 20%, white 1px, transparent 0),
-    radial-gradient(1px 1px at 80% 50%, white 1px, transparent 0);
-  background-size: 200px 200px;
+    radial-gradient(1.5px 1.5px at 10% 10%, rgba(255, 255, 255, 0.8) 1px, transparent 0),
+    radial-gradient(1px 1px at 30% 40%, rgba(255, 255, 255, 0.6) 1px, transparent 0),
+    radial-gradient(1.2px 1.2px at 50% 20%, rgba(255, 255, 255, 0.7) 1px, transparent 0),
+    radial-gradient(1.3px 1.3px at 70% 60%, rgba(255, 255, 255, 0.7) 1px, transparent 0),
+    radial-gradient(1px 1px at 90% 30%, rgba(255, 255, 255, 0.6) 1px, transparent 0);
+  background-size: 250px 250px;
   animation: twinkle 8s ease-in-out infinite alternate;
-  opacity: 0.3;
+  opacity: 0.4;
   pointer-events: none;
+  z-index: 0;
 }
 
-/* Enhance card backgrounds with better text contrast */
+/* Enhanced card design */
 .bg-card {
-  background: rgba(30, 32, 70, 0.7) !important;
+  background: rgba(23, 25, 54, 0.7) !important;
   backdrop-filter: blur(12px) !important;
   border: 1px solid rgba(138, 120, 248, 0.15) !important;
   box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3) !important;
 }
 
-/* Improve text visibility */
+/* High contrast text */
 .bg-card, .card {
   color: #ffffff !important;
 }
@@ -48,22 +49,42 @@ body::before {
   color: rgba(255, 255, 255, 0.8) !important;
 }
 
-/* Make input text more visible */
+/* Form elements contrast */
 input, textarea, select {
   color: white !important;
-  background: rgba(255, 255, 255, 0.05) !important;
+  background: rgba(23, 25, 54, 0.7) !important;
+  border-color: rgba(138, 120, 248, 0.15) !important;
+  backdrop-filter: blur(12px) !important;
+}
+
+/* Price display boxes */
+.bg-background, div[aria-label="Price"] {
+  background-color: rgba(23, 25, 54, 0.7) !important;
+  border-color: rgba(138, 120, 248, 0.15) !important;
+  backdrop-filter: blur(12px) !important;
+  color: white !important;
+}
+
+/* Numeric input styling */
+input[type="number"], 
+input[type="text"][inputmode="decimal"] {
+  padding-left: 16px !important;
+  padding-right: 16px !important;
+  text-align: right !important;
+}
+
+/* Currency input containers */
+.bg-card .flex input {
+  padding-left: 16px !important;
+  padding-right: 16px !important;
+  text-align: right !important;
 }
 
 input::placeholder, textarea::placeholder {
   color: rgba(255, 255, 255, 0.5) !important;
 }
 
-/* Enhanced text contrast */
-.font-semibold, .font-bold {
-  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.2);
-}
-
-/* Glowing effect for primary buttons */
+/* Button styling */
 .bg-primary {
   background: linear-gradient(135deg, #6366f1, #8b5cf6) !important;
   box-shadow: 0 0 20px rgba(99, 102, 241, 0.3);
@@ -76,7 +97,51 @@ input::placeholder, textarea::placeholder {
   transform: translateY(-1px);
 }
 
+/* Text enhancements */
+.font-semibold, .font-bold {
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.2);
+}
+
+h1, h2, h3, h4 {
+  color: white !important;
+}
+
+/* Animations */
 @keyframes twinkle {
-  0% { opacity: 0.2; }
-  100% { opacity: 0.4; }
+  0% { opacity: 0.3; }
+  100% { opacity: 0.5; }
+}
+
+/* Additional contrast fixes */
+.border {
+  border-color: rgba(255, 255, 255, 0.1) !important;
+}
+
+.bg-muted {
+  background-color: rgba(255, 255, 255, 0.05) !important;
+}
+
+/* Token selection boxes styling */
+button[role="combobox"],
+[role="combobox"] {
+  background-color: rgba(23, 25, 54, 0.7) !important;
+  border-color: rgba(138, 120, 248, 0.15) !important;
+  color: white !important;
+}
+
+button[role="combobox"]:hover,
+[role="combobox"]:hover {
+  background-color: rgba(30, 32, 70, 0.8) !important;
+  border-color: rgba(138, 120, 248, 0.25) !important;
+}
+
+/* Enhanced card hover effects */
+.bg-card:hover {
+  border-color: rgba(138, 120, 248, 0.25) !important;
+  box-shadow: 0 4px 25px rgba(0, 0, 0, 0.4) !important;
+}
+
+/* Force dark theme */
+:root {
+  color-scheme: dark;
 }

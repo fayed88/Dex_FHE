@@ -135,10 +135,10 @@ export function SwapCard({ isConnected, onSwap, onOpenSettings, isProcessing }: 
         <div className="flex justify-center -my-2 relative z-10">
           <Button
             data-testid="button-flip-tokens"
-            variant="secondary"
+            variant="ghost"
             size="icon"
             onClick={handleFlipTokens}
-            className="rounded-lg"
+            className="rounded-lg bg-muted/70 text-muted-foreground hover:text-foreground"
           >
             <ArrowDownUp className="w-5 h-5" />
           </Button>
