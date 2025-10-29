@@ -19,7 +19,7 @@ export function DexHeader({ isConnected, walletAddress, onConnect, onDisconnect,
               <Lock className="w-6 h-6 text-primary-foreground" />
             </div>
             <div>
-              <h1 className="text-2xl font-bold">Zama DEX</h1>
+              <h1 className="text-2xl font-bold">AstroDEX</h1>
               <p className="text-xs text-muted-foreground">Fully Confidential Trading</p>
             </div>
           </div>

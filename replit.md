@@ -1,8 +1,8 @@
-# Zama DEX - Confidential Decentralized Exchange
+# AstroDEX - Confidential Decentralized Exchange
 
 ## Overview
 
-Zama DEX is a fully confidential decentralized exchange built on Zama's FHEVM (Fully Homomorphic Encryption Virtual Machine) technology. The platform enables private cryptocurrency trading where all transaction amounts, balances, and trading activity remain encrypted end-to-end. Users can perform token swaps, provide liquidity to pools, create limit orders, and manage portfolios while maintaining complete privacy through homomorphic encryption.
+AstroDEX is a fully confidential decentralized exchange built on FHEVM (Fully Homomorphic Encryption Virtual Machine) technology. The platform enables private cryptocurrency trading where all transaction amounts, balances, and trading activity remain encrypted end-to-end. Users can perform token swaps, provide liquidity to pools, create limit orders, and manage portfolios while maintaining complete privacy through homomorphic encryption.
 
 The application implements a modern DeFi interface inspired by leading DEX platforms (Uniswap, Curve Finance, 1inch) with a focus on trust, precision, and clarity for encrypted financial transactions.
 
