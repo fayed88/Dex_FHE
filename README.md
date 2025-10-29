@@ -1,4 +1,4 @@
-# AstroDEX - Decentralized Exchange with FHE Support
+# AstroDEX - Complete Zama FHE DEX Implementation
 
 AstroDEX is a modern, secure decentralized exchange (DEX) built with privacy-preserving features using Fully Homomorphic Encryption (FHE). The platform offers a sleek dark space theme interface for trading cryptocurrencies with enhanced privacy.
 
